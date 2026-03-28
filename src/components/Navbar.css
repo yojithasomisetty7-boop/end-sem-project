@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2f3e46;
+  padding: 10px 40px;
+  color: white;
+}
+
+/* LEFT */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-left img {
+  width: 40px;
+}
+
+.nav-left h2 {
+  margin: 0;
+}
+
+/* RIGHT */
+.nav-right {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-right button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.nav-right button:hover {
+  color: #84a98c;
+}

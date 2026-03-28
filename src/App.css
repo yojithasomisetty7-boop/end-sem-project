@@ -1,0 +1,203 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* HEADER / TITLE */
+.title {
+  text-align: center;
+  background: #2f3e46;
+  color: white;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background: #354f52;
+  padding: 12px;
+}
+
+.navbar button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.navbar button:hover {
+  color: #cad2c5;
+}
+
+/* CENTER CONTAINER */
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 30px 0;
+}
+
+/* MAIN CARD CONTAINER */
+.container {
+  width: 700px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* FORM */
+.form {
+  width: 350px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form input,
+.form select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form button {
+  padding: 10px;
+  background: #52796f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #354f52;
+}
+
+/* BOOK / ORDER CARDS */
+.card {
+  background: #f8f9fa;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* STATUS COLORS */
+.status {
+  font-weight: bold;
+}
+
+.accepted {
+  color: green;
+}
+
+.rejected {
+  color: red;
+}
+
+.pending {
+  color: orange;
+}
+
+/* BUTTONS */
+.card button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:first-of-type {
+  background: #2a9d8f;
+  color: white;
+}
+
+.card button:last-of-type {
+  background: #e63946;
+  color: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.book-card {
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+}
+/* ABOUT PAGE FIX */
+.about {
+  display: flex;
+  flex-direction: column;   /* stack vertically */
+  align-items: center;      /* center horizontally */
+  justify-content: center;  /* center vertically */
+  text-align: center;
+  height: 80vh;
+  padding: 20px;
+}
+
+.about h1 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.about p {
+  max-width: 600px;
+  color: #555;
+  font-size: 16px;
+}
+/* GRID */
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.book-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+/* IMAGE */
+.book-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* INFO */
+.book-info {
+  padding: 10px;
+}
